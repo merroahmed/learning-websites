@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS - CodeLearn</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root { --html-color: #264de4; }
+    .lesson-num { color: #264de4 !important; }
+    .lesson-card:hover { border-color: #264de440 !important; }
+    .level-title { border-right-color: #264de4 !important; }
+  </style>
+</head>
+<body data-lang="css">
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="logo">
+        <a href="../index.html" style="text-decoration:none;color:inherit;display:flex;align-items:center;gap:10px">
+          <span class="logo-icon">&lt;/&gt;</span><span class="logo-text">CodeLearn</span>
+        </a>
+      </div>
+      <div style="display:flex;align-items:center">
+        <button class="theme-toggle" id="theme-toggle">☀️ نهار</button>
+        <div class="nav-links">
+          <a href="../html/index.html" class="nav-link html-link">HTML</a>
+          <a href="index.html" class="nav-link css-link">CSS</a>
+          <a href="../js/index.html" class="nav-link js-link">JS</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="lesson-page">
+    <a href="../index.html" class="back-btn">→ الرئيسية</a>
+    <div style="display:flex;align-items:center;gap:1rem;margin-bottom:2rem;flex-wrap:wrap">
+      <h1 style="font-size:2rem;font-weight:900">دروس <span style="color:#264de4">CSS</span></h1>
+      <span style="background:#264de420;color:#264de4;padding:4px 14px;border-radius:20px;font-size:0.82rem;font-family:var(--font-code)">14 درس</span>
+    </div>
+
+    <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:1rem 1.5rem;margin-bottom:2rem;display:flex;align-items:center;gap:1rem">
+      <span style="font-size:0.85rem;color:var(--text-muted)">تقدمك</span>
+      <div class="progress-bar-wrap" style="flex:1;margin-bottom:0">
+        <div class="progress-bar-fill" id="progress-fill" style="width:0%"></div>
+      </div>
+      <span id="progress-label" style="font-size:0.85rem;color:var(--accent);font-family:var(--font-code);min-width:32px">0%</span>
+    </div>
+
+    <div class="level-section">
+      <h2 class="level-title">🌱 المستوى الأول — المبتدئ</h2>
+      <div class="lessons-grid">
+        <a href="lesson1.html" class="lesson-card"><div class="lesson-num">01</div><h3>ما هو CSS؟</h3><p>مقدمة وطريقة الربط</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-1"></div></a>
+        <a href="lesson2.html" class="lesson-card"><div class="lesson-num">02</div><h3>المحددات Selectors</h3><p>class, id, element</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-2"></div></a>
+        <a href="lesson3.html" class="lesson-card"><div class="lesson-num">03</div><h3>الألوان والخلفيات</h3><p>color, background</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-3"></div></a>
+        <a href="lesson4.html" class="lesson-card"><div class="lesson-num">04</div><h3>الخطوط والنصوص</h3><p>font-size, font-family</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-4"></div></a>
+        <a href="lesson5.html" class="lesson-card"><div class="lesson-num">05</div><h3>Box Model</h3><p>margin, padding, border</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-5"></div></a>
+      </div>
+    </div>
+
+    <div class="level-section">
+      <h2 class="level-title">⚡ المستوى الثاني — متوسط</h2>
+      <div class="lessons-grid">
+        <a href="lesson6.html" class="lesson-card"><div class="lesson-num">06</div><h3>Flexbox</h3><p>التخطيط المرن</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-6"></div></a>
+        <a href="lesson7.html" class="lesson-card"><div class="lesson-num">07</div><h3>Grid Layout</h3><p>الشبكة الثنائية</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-7"></div></a>
+        <a href="lesson8.html" class="lesson-card"><div class="lesson-num">08</div><h3>Responsive Design</h3><p>Media Queries</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-8"></div></a>
+        <a href="lesson9.html" class="lesson-card"><div class="lesson-num">09</div><h3>Pseudo-classes</h3><p>:hover, :focus, :nth-child</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-9"></div></a>
+      </div>
+    </div>
+
+    <div class="level-section">
+      <h2 class="level-title">🚀 المستوى الثالث — متقدم</h2>
+      <div class="lessons-grid">
+        <a href="lesson10.html" class="lesson-card"><div class="lesson-num">10</div><h3>الانتقالات</h3><p>transition, animation</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-10"></div></a>
+        <a href="lesson11.html" class="lesson-card"><div class="lesson-num">11</div><h3>Keyframes</h3><p>تحريك العناصر</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-11"></div></a>
+        <a href="lesson12.html" class="lesson-card"><div class="lesson-num">12</div><h3>CSS Variables</h3><p>المتغيرات المخصصة</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-12"></div></a>
+        <a href="lesson13.html" class="lesson-card"><div class="lesson-num">13</div><h3>Transforms</h3><p>rotate, scale, translate</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🧠</span></div><div class="lesson-stars" id="stars-css-13"></div></a>
+        <a href="lesson14.html" class="lesson-card"><div class="lesson-num">14</div><h3>مشروع تطبيقي</h3><p>صفحة كاملة بـ CSS احترافي</p><div class="lesson-meta"><span>🎬</span><span>📖</span><span>🏆</span></div><div class="lesson-stars" id="stars-css-14"></div></a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer"><p>CodeLearn &copy; 2025 — رحلة CSS</p></footer>
+  <script src="../js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const prog = JSON.parse(localStorage.getItem('progress_css') || '{}');
+      for (let i = 1; i <= 14; i++) {
+        const el = document.getElementById('stars-css-' + i);
+        if (el && prog['lesson' + i]) el.textContent = '⭐'.repeat(prog['lesson' + i].stars);
+      }
+      const done = Object.keys(prog).length;
+      const pct = Math.round((done / 14) * 100);
+      document.getElementById('progress-fill').style.width = pct + '%';
+      document.getElementById('progress-label').textContent = pct + '%';
+    });
+  </script>
+  <style>
+    .level-section { margin-bottom: 2.5rem; }
+    .level-title { font-size:1.1rem;font-weight:700;margin-bottom:1.2rem;padding-right:0.5rem;border-right:3px solid #264de4; }
+    .lessons-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem; }
+    .lesson-card { background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.3rem;text-decoration:none;color:var(--text);transition:transform 0.2s,border-color 0.2s;display:flex;flex-direction:column;gap:0.5rem; }
+    .lesson-card:hover { transform:translateY(-4px); }
+    .lesson-num { font-family:var(--font-code);font-size:0.75rem; }
+    .lesson-card h3 { font-size:0.95rem;font-weight:700; }
+    .lesson-card p { font-size:0.8rem;color:var(--text-muted); }
+    .lesson-meta { display:flex;gap:6px;flex-wrap:wrap;margin-top:0.3rem; }
+    .lesson-meta span { font-size:0.72rem;background:rgba(255,255,255,0.05);padding:2px 8px;border-radius:10px;color:var(--text-muted); }
+    .lesson-stars { font-size:0.82rem;margin-top:auto;min-height:18px; }
+  </style>
+</body>
+</html>

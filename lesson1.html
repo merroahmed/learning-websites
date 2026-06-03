@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>درس 1: ما هو CSS؟ - CodeLearn</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body data-lang="css">
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="logo">
+        <a href="../index.html" style="text-decoration:none;color:inherit;display:flex;align-items:center;gap:10px">
+          <span class="logo-icon">&lt;/&gt;</span><span class="logo-text">CodeLearn</span>
+        </a>
+      </div>
+      <div style="display:flex;align-items:center">
+        <button class="theme-toggle" id="theme-toggle">☀️ نهار</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="lesson-page">
+    <a href="index.html" class="back-btn">→ كل دروس CSS</a>
+
+    <div style="display:flex;align-items:center;gap:1rem;margin-bottom:2rem">
+      <span style="font-size:0.8rem;color:var(--text-muted)">تقدمك في CSS</span>
+      <div class="progress-bar-wrap" style="flex:1;margin:0">
+        <div class="progress-bar-fill" id="progress-fill" style="width:0%;background:linear-gradient(90deg,#264de4,#7c4dff)"></div>
+      </div>
+      <span id="progress-label" style="font-size:0.8rem;color:#264de4;font-family:var(--font-code)">0%</span>
+    </div>
+
+    <div class="lesson-layout">
+      <aside class="sidebar">
+        <h4>دروس CSS</h4>
+        <a href="lesson1.html" class="sidebar-item active" data-lesson="lesson1"><span>01 — ما هو CSS؟</span><span class="sidebar-star"></span></a>
+        <a href="lesson2.html" class="sidebar-item" data-lesson="lesson2"><span>02 — Selectors</span><span class="sidebar-star"></span></a>
+        <a href="lesson3.html" class="sidebar-item" data-lesson="lesson3"><span>03 — الألوان</span><span class="sidebar-star"></span></a>
+        <a href="lesson4.html" class="sidebar-item" data-lesson="lesson4"><span>04 — الخطوط</span><span class="sidebar-star"></span></a>
+        <a href="lesson5.html" class="sidebar-item" data-lesson="lesson5"><span>05 — Box Model</span><span class="sidebar-star"></span></a>
+        <a href="lesson6.html" class="sidebar-item" data-lesson="lesson6"><span>06 — Flexbox</span><span class="sidebar-star"></span></a>
+        <a href="lesson7.html" class="sidebar-item" data-lesson="lesson7"><span>07 — Grid</span><span class="sidebar-star"></span></a>
+        <a href="lesson8.html" class="sidebar-item" data-lesson="lesson8"><span>08 — Responsive</span><span class="sidebar-star"></span></a>
+        <a href="lesson9.html" class="sidebar-item" data-lesson="lesson9"><span>09 — Pseudo-classes</span><span class="sidebar-star"></span></a>
+        <a href="lesson10.html" class="sidebar-item" data-lesson="lesson10"><span>10 — Transitions</span><span class="sidebar-star"></span></a>
+        <a href="lesson11.html" class="sidebar-item" data-lesson="lesson11"><span>11 — Keyframes</span><span class="sidebar-star"></span></a>
+        <a href="lesson12.html" class="sidebar-item" data-lesson="lesson12"><span>12 — Variables</span><span class="sidebar-star"></span></a>
+        <a href="lesson13.html" class="sidebar-item" data-lesson="lesson13"><span>13 — Transforms</span><span class="sidebar-star"></span></a>
+        <a href="lesson14.html" class="sidebar-item" data-lesson="lesson14"><span>14 — مشروع</span><span class="sidebar-star"></span></a>
+      </aside>
+
+      <main class="main-lesson">
+        <div class="lesson-header">
+          <div class="lesson-number" style="color:#264de4">الدرس 01 — المستوى المبتدئ</div>
+          <h1 class="lesson-title">ما هو CSS؟</h1>
+        </div>
+
+        <div class="journey-steps">
+          <div class="jstep active" id="jstep-1">🎬 شاهد</div>
+          <div class="jstep" id="jstep-2">📖 اقرأ</div>
+          <div class="jstep" id="jstep-3">🧠 اختبر</div>
+          <div class="jstep" id="jstep-4">⭐ نجومك</div>
+        </div>
+
+        <section id="section-video">
+          <h2 class="step-heading">🎬 الخطوة الأولى — شاهد الفيديو</h2>
+          <div class="video-wrap">
+            <iframe src="https://www.youtube.com/embed/1Rs2ND1ryYc" title="مقدمة CSS" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+          </div>
+          <button class="next-step-btn" style="background:linear-gradient(135deg,#264de4,#7c4dff)" onclick="goToStep(2)">انتهيت من الفيديو ← اقرأ الشرح</button>
+        </section>
+
+        <section id="section-theory" style="display:none">
+          <h2 class="step-heading">📖 الخطوة الثانية — الشرح النصي</h2>
+          <div class="theory-card">
+            <h3>ما هو CSS؟</h3>
+            <p><strong>CSS</strong> اختصار لـ <em>Cascading Style Sheets</em>. هي اللغة المسؤولة عن مظهر صفحات الويب — الألوان، الخطوط، المسافات، والتخطيط.</p>
+            <p>بدون CSS، الصفحة مجرد نص عادي. مع CSS، تصبح موقعاً جميلاً واحترافياً.</p>
+            <h3 style="margin-top:1.2rem">طرق ربط CSS بـ HTML</h3>
+            <div class="code-example">
+<span style="color:#888">/* 1. ملف خارجي (الأفضل) */</span>
+<span class="c-tag">&lt;link</span> <span class="c-prop">rel</span>="<span class="c-str">stylesheet</span>" <span class="c-prop">href</span>="<span class="c-str">style.css</span>"<span class="c-tag">&gt;</span>
+
+<span style="color:#888">/* 2. داخل الصفحة */</span>
+<span class="c-tag">&lt;style&gt;</span>
+  <span class="c-sel">h1</span> { <span class="c-prop">color</span>: <span class="c-val">blue</span>; }
+<span class="c-tag">&lt;/style&gt;</span>
+
+<span style="color:#888">/* 3. مباشرة في التاغ (تجنبه) */</span>
+<span class="c-tag">&lt;h1</span> <span class="c-prop">style</span>="<span class="c-str">color: blue</span>"<span class="c-tag">&gt;</span></div>
+            <h3 style="margin-top:1.2rem">بنية قاعدة CSS</h3>
+            <div class="code-example">
+<span class="c-sel">selector</span> {
+  <span class="c-prop">property</span>: <span class="c-val">value</span>;
+}
+
+<span style="color:#888">/* مثال: */</span>
+<span class="c-sel">h1</span> {
+  <span class="c-prop">color</span>: <span class="c-val">#264de4</span>;
+  <span class="c-prop">font-size</span>: <span class="c-val">2rem</span>;
+}</div>
+            <div style="background:var(--accent)10;border:1px solid var(--accent)30;border-radius:10px;padding:1rem;margin-top:1rem">
+              💡 الـ Cascading تعني أن القواعد تتراكب فوق بعض — الأخيرة تكسب!
+            </div>
+          </div>
+          <button class="next-step-btn" style="background:linear-gradient(135deg,#264de4,#7c4dff)" onclick="goToStep(3)">فاهم الشرح ← حل الكويز</button>
+        </section>
+
+        <section id="section-quiz" style="display:none">
+          <h2 class="step-heading">🧠 الخطوة الثالثة — اختبر نفسك</h2>
+          <div class="quiz-section">
+            <div class="quiz-question" id="quiz-q-0">
+              <div class="quiz-q-text">1. ماذا تعني CSS اختصاراً؟</div>
+              <div class="quiz-options">
+                <div class="quiz-opt">Computer Style Sheets</div>
+                <div class="quiz-opt">Cascading Style Sheets</div>
+                <div class="quiz-opt">Creative Style System</div>
+                <div class="quiz-opt">Coded Style Syntax</div>
+              </div>
+            </div>
+            <div class="quiz-question" id="quiz-q-1">
+              <div class="quiz-q-text">2. ما أفضل طريقة لربط CSS بالصفحة؟</div>
+              <div class="quiz-options">
+                <div class="quiz-opt">كتابته مباشرة في التاغ</div>
+                <div class="quiz-opt">ملف خارجي .css</div>
+                <div class="quiz-opt">داخل &lt;body&gt;</div>
+                <div class="quiz-opt">لا فرق بين الطرق</div>
+              </div>
+            </div>
+            <div class="quiz-question" id="quiz-q-2">
+              <div class="quiz-q-text">3. ما الخطأ في هذا الكود؟ h1 { color = blue }</div>
+              <div class="quiz-options">
+                <div class="quiz-opt">يجب استخدام : بدل =</div>
+                <div class="quiz-opt">h1 خطأ</div>
+                <div class="quiz-opt">blue يجب أن تكون بين ""</div>
+                <div class="quiz-opt">لا يوجد خطأ</div>
+              </div>
+            </div>
+            <div id="quiz-result" style="display:none" class="quiz-result"></div>
+          </div>
+        </section>
+
+        <div style="display:flex;justify-content:space-between;margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--border)">
+          <span style="color:var(--text-muted);font-size:0.88rem">الدرس الأول</span>
+          <a href="lesson2.html" class="next-step-btn" style="background:linear-gradient(135deg,#264de4,#7c4dff);text-decoration:none;display:inline-block">الدرس التالي ←</a>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="stars-modal" id="stars-modal">
+    <div class="stars-box">
+      <h2 style="font-size:1.3rem;margin-bottom:0.5rem">🎉 أحسنت!</h2>
+      <div class="stars-display" id="stars-display">⭐⭐⭐</div>
+      <p id="stars-msg" style="color:var(--text-muted);margin-top:0.5rem"></p>
+      <button class="stars-close-btn" onclick="closeStarsModal();goToStep(4)">رائع! متابعة</button>
+    </div>
+  </div>
+
+  <footer class="footer"><p>CodeLearn &copy; 2025</p></footer>
+  <script src="../js/main.js"></script>
+  <script>
+    const questions = [{ correct: 1 }, { correct: 1 }, { correct: 0 }];
+    document.addEventListener('DOMContentLoaded', () => {
+      initQuiz(questions, 'css', 'lesson1');
+      updateSidebar('css');
+      const prog = JSON.parse(localStorage.getItem('progress_css') || '{}');
+      const pct = Math.round((Object.keys(prog).length / 14) * 100);
+      document.getElementById('progress-fill').style.width = pct + '%';
+      document.getElementById('progress-label').textContent = pct + '%';
+    });
+    function goToStep(n) {
+      document.getElementById('section-video').style.display = n === 1 ? 'block' : 'none';
+      document.getElementById('section-theory').style.display = n === 2 ? 'block' : 'none';
+      document.getElementById('section-quiz').style.display = n >= 3 ? 'block' : 'none';
+      [1,2,3,4].forEach(i => {
+        document.getElementById('jstep-'+i).classList.toggle('active', i===n);
+        document.getElementById('jstep-'+i).classList.toggle('done-step', i<n);
+      });
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+  </script>
+  <style>
+    .journey-steps { display:flex;gap:0;margin-bottom:2rem;background:var(--bg-card);border:1px solid var(--border);border-radius:12px;overflow:hidden; }
+    .jstep { flex:1;text-align:center;padding:10px 6px;font-size:0.82rem;color:var(--text-muted);border-left:1px solid var(--border);transition:all 0.2s; }
+    .jstep:last-child { border-left:none; }
+    .jstep.active { background:#264de420;color:#264de4;font-weight:700; }
+    .jstep.done-step { color:#264de4;opacity:0.5; }
+    .step-heading { font-size:1.2rem;font-weight:700;margin-bottom:1.2rem; }
+    .next-step-btn { margin-top:1.5rem;padding:12px 28px;border-radius:30px;color:#fff;font-weight:700;font-size:0.95rem;border:none;cursor:pointer;font-family:var(--font);transition:opacity 0.2s,transform 0.2s; }
+    .next-step-btn:hover { opacity:0.9;transform:translateY(-2px); }
+  </style>
+</body>
+</html>
